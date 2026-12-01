@@ -6,6 +6,7 @@ Edija Tanona vietne [tanediq.com](https://tanediq.com), publicēta ar GitHub Pag
 |---|---|
 | `/` | TanEdiQ sākumlapa: darbi, par mani, kontakti |
 | `/gramata/` | *AI risinājumu praktiskā pavārgrāmata* (ISBN 978-9934-38-841-5) |
+| `/gramata/ieskats/` | Ieskats grāmatā: 19 lappuses (titullapa, par autoru, priekšvārds, saturs, 1. nodaļas sākums) |
 | `/assets/` | Kopīgais stils (`tanediq.css`), skripts (`tanediq.js`) un attēli |
 
 Jaunu apakšlapu pievieno kā mapi ar `index.html`, kas ielādē `../assets/tanediq.css` un `../assets/tanediq.js`.
