@@ -1,6 +1,41 @@
-// tanediq.com — shared page behaviour: e-mail links, copy button, hero network
+// tanediq.com — shared page behaviour: language, e-mail links, copy button, hero network
 (function () {
   var EMAIL = "Edijs.Tanons@datakom.lv";
+  var LANG = (document.documentElement.lang || "lv").slice(0, 2);
+  var T = LANG === "en"
+    ? { copied: "Copied", select: "Selected, press Ctrl+C" }
+    : { copied: "Nokopēts", select: "Iezīmēts, nospiediet Ctrl+C" };
+
+  // Language: remember an explicit choice; suggest the other language once, never redirect
+  var KEY = "tq-lang";
+  function getPref() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function setPref(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function countEvent(path) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, event: true }); } catch (e) {} }
+  var switches = document.querySelectorAll("a[data-lang-switch]");
+  switches.forEach(function (a) {
+    a.addEventListener("click", function () { setPref(a.getAttribute("data-lang-switch")); });
+  });
+  var other = switches[0];
+  if (other && !getPref()) {
+    var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""])
+      .map(function (l) { return String(l).toLowerCase().slice(0, 2); });
+    var target = other.getAttribute("data-lang-switch");
+    var suggest = LANG === "lv" ? langs.indexOf("lv") === -1 : langs[0] === "lv";
+    if (suggest) {
+      var bar = document.createElement("div");
+      bar.className = "lang-bar"; bar.setAttribute("lang", target);
+      var note = other.getAttribute("data-lang-note") || (target === "en" ? "This page is also available in English." : "Šī lapa ir pieejama arī latviešu valodā.");
+      var go = target === "en" ? "Read in English" : "Lasīt latviski";
+      var close = target === "en" ? "Close" : "Aizvērt";
+      bar.innerHTML = '<div class="wrap"><p></p><a></a><button type="button">×</button></div>';
+      bar.querySelector("p").textContent = note;
+      var link = bar.querySelector("a"); link.href = other.href; link.hreflang = target; link.textContent = go + " →";
+      var btn0 = bar.querySelector("button"); btn0.setAttribute("aria-label", close); btn0.title = close;
+      link.addEventListener("click", function () { setPref(target); countEvent("valoda/josla-" + target); });
+      btn0.addEventListener("click", function () { setPref(LANG); bar.remove(); countEvent("valoda/josla-aizvert-" + target); });
+      document.body.insertBefore(bar, document.body.firstChild);
+    }
+  }
 
   // Links with data-subject open an e-mail with a prefilled subject
   document.querySelectorAll("a.write[data-subject]").forEach(function (a) {
@@ -18,9 +53,9 @@
     btn.addEventListener("click", function () {
       try {
         navigator.clipboard.writeText(EMAIL).then(
-          function () { msg.textContent = "Nokopēts"; },
-          function () { selectEmail(); msg.textContent = "Iezīmēts, nospiediet Ctrl+C"; });
-      } catch (e) { selectEmail(); msg.textContent = "Iezīmēts, nospiediet Ctrl+C"; }
+          function () { msg.textContent = T.copied; },
+          function () { selectEmail(); msg.textContent = T.select; });
+      } catch (e) { selectEmail(); msg.textContent = T.select; }
       setTimeout(function () { msg.textContent = ""; }, 3000);
     });
   }

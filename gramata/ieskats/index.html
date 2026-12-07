@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../assets/tanediq.css?v=5">
+<link rel="stylesheet" href="../../assets/tanediq.css?v=6">
 <link rel="icon" href="../../icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../favicon.ico" sizes="any">
@@ -143,7 +143,13 @@
       <a href="../#iegade">Iegāde</a>
       <a href="../#autors">Autors</a>
     </nav>
-    <a class="btn btn-primary" data-goatcounter-click="gramata/ieskats-galvene-sazinaties" href="../#sadarbiba">Sazināties</a>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="Valoda">
+        <a href="./" hreflang="lv" lang="lv" aria-current="page" title="Latviski">LV</a>
+        <a href="../../en/book/" hreflang="en" lang="en" data-lang-switch="en" data-lang-note="This book is also available in English." title="English">EN</a>
+      </div>
+      <a class="btn btn-primary" data-goatcounter-click="gramata/ieskats-galvene-sazinaties" href="../#sadarbiba">Sazināties</a>
+    </div>
   </div>
 </header>
 
@@ -328,7 +334,7 @@
   </div>
 </footer>
 <script data-goatcounter="https://tanediq.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="../../assets/tanediq.js?v=4"></script>
+<script src="../../assets/tanediq.js?v=5"></script>
 <script>
 (function(){
   var pages=[].slice.call(document.querySelectorAll('.page')), N=pages.length, cur=0, endCounted=false;

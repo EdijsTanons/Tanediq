@@ -6,19 +6,23 @@
 <title>AI risinājumu praktiskā pavārgrāmata · TanEdiQ</title>
 <meta name="description" content="Edija Tanona grāmata par to, kā no idejas un datiem nonākt līdz drošam, pārbaudītam AI risinājumam. E-grāmata nopērkama Jāņa Rozes e-veikalā.">
 <link rel="canonical" href="https://tanediq.com/gramata/">
+<link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/">
+<link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/">
+<link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/">
 <meta property="og:type" content="book">
 <meta property="og:title" content="AI risinājumu praktiskā pavārgrāmata · Edijs Tanons">
 <meta property="og:description" content="No idejas un datiem līdz drošam, pārbaudītam AI risinājumam. E-grāmata nopērkama Jāņa Rozes e-veikalā.">
 <meta property="og:url" content="https://tanediq.com/gramata/">
 <meta property="og:image" content="https://tanediq.com/assets/cover.jpg">
 <meta property="og:locale" content="lv_LV">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:site_name" content="TanEdiQ">
 <meta property="book:isbn" content="9789934388415">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/tanediq.css?v=5">
+<link rel="stylesheet" href="../assets/tanediq.css?v=6">
 <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="../icon-96.png" type="image/png" sizes="96x96">
 <link rel="icon" href="../icon-48.png" type="image/png" sizes="48x48">
@@ -41,6 +45,9 @@
    "isbn": "9789934388415",
    "bookFormat": "https://schema.org/EBook",
    "copyrightYear": 2026,
+   "workTranslation": {
+    "@id": "https://tanediq.com/en/book/#book"
+   },
    "author": {
     "@id": "https://tanediq.com/#edijs-tanons"
    },
@@ -128,7 +135,13 @@
       <a href="#autors">Autors</a>
       <a href="#sadarbiba">Sadarbība</a>
     </nav>
-    <a class="btn btn-primary" data-goatcounter-click="gramata/galvene-sazinaties" href="#sadarbiba">Sazināties</a>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="Valoda">
+        <a href="./" hreflang="lv" lang="lv" aria-current="page" title="Latviski">LV</a>
+        <a href="../en/book/" hreflang="en" lang="en" data-lang-switch="en" title="English">EN</a>
+      </div>
+      <a class="btn btn-primary" data-goatcounter-click="gramata/galvene-sazinaties" href="#sadarbiba">Sazināties</a>
+    </div>
   </div>
 </header>
 
@@ -151,6 +164,7 @@
           <span>Autors <b>Edijs Tanons</b></span>
           <span>ISBN <b>978-9934-38-841-5</b></span>
           <span>Valoda <b>latviešu</b></span>
+          <span>Arī <a data-goatcounter-click="gramata/hero-anglu" href="../en/book/" hreflang="en">angliski</a></span>
         </div>
       </div>
       <div class="cover-wrap">
@@ -296,6 +310,11 @@
           <a class="btn btn-ghost" data-goatcounter-click="gramata/iegade-ieskats" href="ieskats/">Lasīt ieskatu</a>
           <a class="btn btn-ghost write" data-goatcounter-click="gramata/komandas-pasutijums" data-subject="Grāmata komandai" href="#sadarbiba">Pasūtījums komandai</a>
         </div>
+        <div class="edition">
+          <img src="../assets/cover-en.jpg" alt="" width="620" height="991" loading="lazy">
+          <p><b>Angļu izdevums:</b> <span lang="en">“The Practical AI Solutions Cookbook”</span> drīzumā būs pieejams Amazon. Noderēs ārvalstu kolēģiem un partneriem.</p>
+          <a data-goatcounter-click="gramata/iegade-anglu" href="../en/book/" hreflang="en">Angļu lapa →</a>
+        </div>
       </div>
       <div class="buy-card">
         <span class="chip">Pieejama</span>
@@ -308,6 +327,7 @@
           <dt>ISBN</dt><dd>978-9934-38-841-5</dd>
           <dt>UDK</dt><dd>004.8(03)</dd>
           <dt>Valoda</dt><dd>latviešu</dd>
+          <dt>Citās valodās</dt><dd><a href="../en/book/" hreflang="en">angļu</a> (drīzumā Amazon)</dd>
         </dl>
         <p class="muted" style="font-size:var(--t-xs)">Regulējuma informācija (AI Act, GDPR, MIC speciālā regulatīvā vide) atbilst stāvoklim 2026. gada oktobrī.</p>
       </div>
@@ -409,10 +429,10 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Edijs Tanons · <a href="../">TanEdiQ</a> · <span lang="en">Intelligence in action</span></span>
-    <span>ISBN 978-9934-38-841-5</span>
+    <span>ISBN 978-9934-38-841-5 · <a href="../en/book/" hreflang="en" lang="en" data-lang-switch="en">English</a></span>
   </div>
 </footer>
 <script data-goatcounter="https://tanediq.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="../assets/tanediq.js?v=4"></script>
+<script src="../assets/tanediq.js?v=5"></script>
 </body>
 </html>

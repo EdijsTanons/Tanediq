@@ -1,15 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tanediq.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/"/>
+  </url>
+  <url>
+    <loc>https://tanediq.com/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/"/>
   </url>
   <url>
     <loc>https://tanediq.com/gramata/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/"/>
+  </url>
+  <url>
+    <loc>https://tanediq.com/en/book/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/"/>
   </url>
   <url>
     <loc>https://tanediq.com/gramata/ieskats/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

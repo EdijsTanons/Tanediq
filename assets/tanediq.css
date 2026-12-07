@@ -222,3 +222,25 @@ a.work:hover{border-color:var(--accent);transform:translateY(-2px)}
 .brand .logo{display:block;height:30px;width:auto}
 .logo-g{fill:var(--brand)}
 .home-hero .hero-grid{grid-template-columns:minmax(0,1fr)}
+
+/* ---- language: switch in header, suggestion bar, edition note ---- */
+.top-actions{display:flex;align-items:center;gap:12px;flex:none}
+.lang{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.04em}
+.lang a{display:grid;place-items:center;min-width:40px;height:34px;padding:0 10px;border-radius:999px;text-decoration:none;color:var(--muted)}
+.lang a:hover{color:var(--fg)}
+.lang a[aria-current]{background:var(--accent-soft);color:var(--fg);box-shadow:inset 0 0 0 1px var(--accent)}
+@media (max-width:460px){.top-actions .btn{display:none}}
+.lang-bar{background:var(--bg-2);border-bottom:1px solid var(--line);font-size:var(--t-s)}
+.lang-bar .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px 16px;padding-block:6px}
+.lang-bar p{color:var(--fg);line-height:1.35}
+.lang-bar a{font-weight:600;color:var(--accent);text-decoration:none;padding-block:8px}
+.lang-bar a:hover{text-decoration:underline}
+.lang-bar button{display:grid;place-items:center;width:40px;height:40px;margin-right:-10px;border:0;background:none;color:var(--muted);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer;border-radius:50%}
+.lang-bar button:hover{color:var(--fg)}
+.btn-soon{border:1px dashed var(--accent);color:var(--fg);background:var(--accent-soft);cursor:default}
+.edition{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:4px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);font-size:var(--t-s)}
+.edition img{width:44px;height:auto;border-radius:2px 4px 4px 2px;box-shadow:0 0 0 1px var(--line)}
+.edition p{flex:1 1 16rem;color:var(--muted)}
+.edition b{color:var(--fg);font-weight:600}
+.edition a{font-weight:600;color:var(--accent);text-decoration:none}
+.edition a:hover{text-decoration:underline}

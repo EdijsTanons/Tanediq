@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Practical AI Solutions Cookbook · Edijs Tanons · TanEdiQ</title>
+<meta name="description" content="A hands-on guide by Edijs Tanons to turning an AI idea into a secure, tested solution: problem, data, model choice, evaluation, security, EU AI Act and deployment. Seven practical recipes. English e-book coming soon on Amazon.">
+<link rel="canonical" href="https://tanediq.com/en/book/">
+<link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/">
+<link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/">
+<link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/">
+<meta property="og:type" content="book">
+<meta property="og:title" content="The Practical AI Solutions Cookbook · Edijs Tanons">
+<meta property="og:description" content="From ideas and data to a secure, tested AI solution. A practical methodology for businesses and innovators, with seven AI recipes.">
+<meta property="og:url" content="https://tanediq.com/en/book/">
+<meta property="og:image" content="https://tanediq.com/assets/cover-en.jpg">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="lv_LV">
+<meta property="og:site_name" content="TanEdiQ">
+<meta property="book:isbn" content="9789934388651">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/tanediq.css?v=6">
+<link rel="icon" href="../../icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../../icon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../icon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Book",
+   "@id": "https://tanediq.com/en/book/#book",
+   "name": "The Practical AI Solutions Cookbook",
+   "alternativeHeadline": "From ideas and data to a secure, tested AI solution",
+   "description": "A hands-on guide for business leaders, public sector teams and technology professionals who want to turn an AI idea into a secure, tested solution: defining the problem, preparing the data, choosing a model, measuring results and deploying the system. Seven practical recipes cover applications such as document assistants, voice agents and computer vision.",
+   "url": "https://tanediq.com/en/book/",
+   "image": "https://tanediq.com/assets/cover-en.jpg",
+   "inLanguage": "en-GB",
+   "isbn": "9789934388651",
+   "bookFormat": "https://schema.org/EBook",
+   "copyrightYear": 2026,
+   "author": {
+    "@id": "https://tanediq.com/#edijs-tanons"
+   },
+   "publisher": {
+    "@id": "https://tanediq.com/#edijs-tanons"
+   },
+   "translationOfWork": {
+    "@id": "https://tanediq.com/gramata/#book"
+   },
+   "about": [
+    "Artificial intelligence",
+    "AI project management",
+    "RAG",
+    "Computer vision",
+    "AI agents",
+    "EU AI Act"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://tanediq.com/#edijs-tanons",
+   "name": "Edijs Tanons",
+   "url": "https://tanediq.com/en/",
+   "jobTitle": "Innovation Director",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Datakom"
+   },
+   "memberOf": {
+    "@type": "Organization",
+    "name": "Latvian IT Cluster"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/tanons"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TanEdiQ",
+     "item": "https://tanediq.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "The Practical AI Solutions Cookbook",
+     "item": "https://tanediq.com/en/book/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><svg class="logo" viewBox="0 0 4763 929" aria-hidden="true" focusable="false"><g transform="scale(0.7938)"><clipPath id="tqlm"><rect width="1578" height="1170"/></clipPath><g clip-path="url(#tqlm)"><g transform="translate(-1320,-756)"><g transform="translate(0.000000,3258.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M16781 24308 c-223 -227 -617 -627 -876 -888 -468 -471 -565 -571 -565 -583 0 -4 1763 -8 3918 -10 4271 -3 3932 1 4252 -56 1460 -264 2644 -1525 2815 -2997 88 -761 -98 -1569 -540 -2339 -52 -91 -95 -174 -95 -184 0 -10 61 -75 138 -147 134 -126 260 -249 791 -769 536 -524 588 -575 598 -575 38 0 380 459 577 773 592 944 900 2205 808 3307 -21 254 -80 641 -122 800 -5 19 -25 98 -45 175 -50 197 -60 232 -85 300 -12 33 -34 96 -50 140 -137 394 -282 695 -525 1095 -332 548 -905 1142 -1461 1517 -441 297 -920 518 -1423 658 -348 97 -536 135 -821 168 -184 21 -198 21 -3535 24 l-3350 3 -404 -412z M19183 22100 c-2762 -3 -4175 -8 -4181 -15 -5 -5 -65 -80 -133 -164 -68 -85 -207 -259 -309 -385 -102 -127 -316 -393 -475 -591 -158 -198 -320 -398 -360 -445 -157 -188 -205 -250 -205 -265 0 -13 204 -15 1978 -15 1567 0 1982 -3 1995 -12 16 -12 17 -224 17 -3202 1 -2112 4 -3195 11 -3207 13 -26 2185 -30 2195 -5 3 8 6 1453 7 3211 2 2828 4 3197 17 3205 9 6 449 10 1141 10 l1127 0 55 73 c86 112 313 402 403 512 44 55 136 172 204 260 69 88 240 304 382 480 350 436 366 456 399 490 27 29 39 65 22 65 -5 1 -33 2 -63 3 -30 1 -1932 0 -4227 -3z M20320 16278 c0 -7 0 -507 -2 -1111 -1 -942 0 -1099 13 -1111 8 -7 77 -37 154 -66 192 -73 214 -81 265 -95 25 -7 110 -34 190 -60 732 -234 1656 -303 2495 -184 416 59 579 97 990 234 351 117 488 176 483 208 -2 11 -115 128 -253 261 -137 132 -472 458 -743 725 -272 267 -504 490 -515 495 -15 5 -74 -2 -177 -22 -479 -94 -859 -89 -1373 19 -458 96 -989 347 -1444 681 -53 39 -83 48 -83 26z M5845 11660 l-80 -5 0 -440 0 -440 895 -2 c819 -3 896 -4 907 -20 10 -12 13 -391 13 -1707 0 -1331 3 -1692 13 -1698 19 -12 1025 -10 1048 2 19 11 19 40 19 1703 0 1304 3 1696 12 1705 9 9 212 12 854 12 717 0 843 2 853 14 15 17 16 855 2 869 -9 9 -4396 16 -4536 7z M11839 11650 c-9 -8 -90 -159 -179 -335 -204 -401 -379 -743 -440 -860 -26 -49 -125 -243 -220 -430 -95 -187 -210 -412 -255 -500 -45 -88 -141 -275 -213 -415 -71 -140 -193 -379 -270 -530 -77 -151 -205 -403 -285 -560 -79 -157 -186 -365 -236 -463 -50 -98 -91 -184 -91 -191 0 -24 37 -26 598 -26 539 0 552 0 572 20 11 11 20 25 20 30 0 20 371 755 387 768 21 15 2403 18 2432 2 10 -5 28 -33 41 -62 12 -29 71 -149 129 -268 59 -118 131 -267 161 -330 29 -63 62 -125 73 -137 l20 -23 571 0 c354 0 577 4 586 10 17 11 -540 1134 -1180 2378 -49 94 -144 279 -211 410 -155 303 -243 470 -288 552 -20 36 -42 76 -49 90 -65 138 -440 861 -453 875 -18 18 -1199 13 -1220 -5z m891 -1566 c389 -780 492 -993 486 -1009 -5 -15 -1492 -24 -1530 -9 -9 3 -16 13 -16 21 0 14 175 368 540 1088 100 198 192 379 203 403 13 27 27 42 37 40 9 -2 120 -213 280 -534z M15568 11657 l-21 -7 5 -2146 c5 -1805 8 -2148 19 -2155 27 -17 1036 -11 1053 6 13 14 15 168 13 1396 -3 1518 -7 1430 56 1358 34 -37 363 -395 667 -723 332 -359 574 -624 794 -871 54 -60 133 -146 176 -190 42 -44 101 -107 131 -141 30 -33 180 -197 334 -364 154 -167 313 -340 354 -384 40 -45 81 -84 90 -88 27 -12 1094 -8 1109 4 18 15 18 4308 0 4309 -153 9 -1042 -2 -1049 -12 -6 -8 -7 -598 -4 -1392 7 -1563 14 -1438 -74 -1340 -25 28 -102 113 -170 190 -69 76 -154 170 -190 208 -36 39 -132 142 -212 230 -81 88 -250 272 -375 409 -126 138 -258 282 -294 321 -119 132 -394 429 -485 525 -50 52 -119 127 -155 165 -35 39 -143 153 -240 255 -97 102 -201 212 -230 245 -29 33 -83 92 -118 130 l-64 70 -550 0 c-302 0 -558 -3 -570 -8z M21065 11660 l-40 -5 -3 -2144 c-1 -1601 1 -2147 9 -2158 16 -19 3967 -19 3993 0 15 11 16 56 14 462 l-3 450 -1457 5 c-1008 3 -1460 8 -1468 16 -7 7 -9 139 -8 415 l3 404 90 7 c50 4 648 7 1330 6 682 -1 1246 1 1253 5 17 11 18 847 0 865 -9 9 -319 12 -1333 12 -1014 0 -1324 3 -1333 12 -21 21 -17 732 4 749 13 11 270 13 1443 14 784 0 1432 4 1439 8 14 10 18 862 3 871 -11 7 -3883 13 -3936 6z M25985 11662 c-246 -1 -393 -6 -399 -12 -15 -15 -19 -4279 -4 -4297 13 -17 2198 -19 2440 -3 695 47 1275 279 1707 686 645 607 812 1561 417 2389 -248 520 -753 920 -1401 1109 -33 10 -73 22 -90 28 -75 23 -275 57 -510 84 -152 18 -963 24 -2160 16z m1895 -896 c803 -18 1355 -526 1354 -1246 -1 -663 -497 -1151 -1254 -1235 -188 -21 -1317 -17 -1330 5 -12 18 -13 2449 -2 2467 12 18 601 23 1232 9z M30910 11660 l-45 -5 -3 -2144 c-1 -1576 1 -2147 9 -2157 16 -19 1018 -21 1037 -2 18 18 17 4293 0 4305 -14 9 -923 11 -998 3z"/></g><g transform="translate(0.000000,3258.000000) scale(0.100000,-0.100000)" class="logo-g"><path d="M22198 17498 c-53 -18 -13 -83 94 -155 20 -13 42 -38 48 -54 7 -16 27 -41 44 -55 33 -28 105 -98 659 -639 192 -187 358 -346 370 -355 12 -8 155 -148 318 -310 467 -465 669 -660 684 -660 7 0 25 -20 39 -44 14 -24 38 -51 53 -61 15 -10 106 -95 201 -189 95 -94 181 -175 190 -179 10 -5 26 -23 36 -40 10 -18 59 -68 108 -112 96 -86 115 -105 247 -237 47 -49 94 -90 103 -93 9 -4 20 -14 23 -24 3 -11 45 -56 93 -102 48 -46 130 -127 182 -179 52 -52 122 -121 155 -152 33 -32 80 -78 104 -103 25 -25 49 -45 54 -45 5 0 29 -16 53 -36 l44 -37 1243 -2 c683 -1 1252 1 1265 6 32 12 27 39 -16 84 -101 106 -632 617 -669 644 -23 17 -49 44 -57 60 -9 16 -30 41 -48 56 -46 37 -377 354 -408 389 -48 56 -116 122 -290 283 -96 90 -184 172 -195 184 -130 138 -437 434 -462 445 -18 8 -40 29 -49 47 -18 34 -413 425 -448 442 -12 6 -26 22 -33 35 -13 28 -412 415 -455 443 -16 10 -28 23 -28 31 0 16 -419 424 -452 440 -13 6 -30 26 -39 43 -9 18 -36 49 -60 69 -24 20 -69 62 -99 94 -40 43 -66 61 -97 69 -54 15 -2465 14 -2505 -1z M34850 11770 c-102 -4 -212 -13 -245 -19 -119 -22 -192 -39 -295 -68 -58 -17 -127 -36 -155 -44 -27 -7 -61 -21 -75 -30 -14 -10 -52 -25 -85 -35 -89 -25 -403 -194 -534 -288 -206 -146 -456 -392 -534 -525 -18 -29 -52 -83 -76 -120 -71 -106 -201 -374 -215 -445 -8 -34 -23 -94 -34 -132 -97 -323 -95 -943 3 -1174 9 -19 24 -64 34 -100 36 -122 107 -291 147 -350 17 -25 42 -65 55 -90 13 -25 41 -70 62 -100 21 -30 52 -75 69 -100 16 -25 50 -60 74 -78 24 -18 44 -39 44 -47 0 -37 420 -393 466 -395 7 0 35 -16 62 -35 248 -170 767 -333 1165 -365 259 -21 678 -6 742 27 17 8 57 17 90 19 59 5 118 16 183 36 36 11 66 56 55 84 -7 20 -76 97 -158 179 -34 33 -74 77 -89 98 -15 21 -38 43 -50 49 -13 5 -31 24 -41 41 -21 35 -264 304 -294 325 -12 9 -77 16 -183 22 -89 5 -192 16 -228 24 -312 70 -359 84 -430 126 -36 22 -76 43 -90 49 -14 5 -50 26 -80 45 -30 20 -60 36 -68 36 -17 0 -229 203 -262 251 -14 21 -48 70 -76 111 -42 61 -144 269 -144 294 0 4 -10 18 -22 31 -38 41 -63 445 -39 635 10 71 58 246 93 338 72 185 298 468 453 565 17 11 46 31 65 46 87 67 350 182 465 203 44 8 112 22 150 30 99 22 293 31 398 17 48 -6 126 -16 175 -21 98 -12 202 -35 247 -55 17 -7 59 -24 95 -36 36 -13 81 -33 100 -45 19 -12 58 -27 85 -34 28 -8 61 -24 75 -39 14 -15 48 -42 75 -60 28 -19 76 -58 107 -88 31 -29 60 -53 65 -53 5 0 23 -19 40 -42 17 -24 65 -88 107 -143 41 -55 87 -129 102 -165 15 -36 37 -83 49 -105 13 -22 26 -60 30 -85 4 -25 15 -75 25 -112 41 -151 51 -430 20 -553 -6 -22 -17 -75 -25 -118 -9 -47 -31 -114 -58 -170 -25 -51 -47 -104 -50 -118 -4 -14 -18 -38 -32 -53 -14 -15 -32 -41 -41 -59 -21 -42 -64 -87 -83 -87 -8 0 -49 35 -90 78 -42 43 -85 85 -96 93 -18 13 -46 47 -138 167 -48 64 -38 63 -590 63 -541 1 -576 -2 -577 -53 0 -10 110 -120 148 -147 18 -12 39 -36 48 -53 8 -16 77 -92 152 -168 75 -77 160 -166 187 -199 28 -34 65 -70 83 -82 18 -12 40 -33 49 -48 9 -14 40 -51 70 -81 29 -30 85 -91 124 -135 39 -44 91 -96 116 -116 24 -19 52 -49 63 -66 10 -17 35 -46 56 -65 20 -18 46 -44 58 -57 11 -13 40 -44 63 -70 22 -25 74 -84 115 -130 137 -158 420 -449 442 -455 35 -9 938 -6 980 3 51 12 63 25 45 49 -66 91 -110 145 -153 188 -105 106 -156 160 -156 167 0 5 -42 56 -94 115 -195 221 -216 247 -216 264 0 9 36 57 79 105 44 48 93 106 110 128 115 152 241 341 241 362 0 7 11 30 24 51 23 37 132 353 160 467 60 241 57 697 -5 950 -5 22 -16 67 -24 100 -18 75 -62 215 -74 229 -4 6 -20 44 -35 83 -15 40 -32 76 -37 79 -6 3 -21 29 -33 57 -23 51 -39 75 -178 269 -120 169 -319 365 -468 463 -25 16 -60 42 -78 57 -18 15 -51 38 -73 50 -22 13 -66 38 -97 55 -87 50 -218 112 -307 145 -151 58 -307 108 -336 108 -15 0 -40 5 -56 11 -30 11 -137 33 -278 55 -112 18 -459 25 -705 14z"/></g></g></g></g><g transform="translate(1510.7,206.4)"><clipPath id="tqlw"><rect width="3252" height="516"/></clipPath><g clip-path="url(#tqlw)"><g transform="translate(-546,-2052)"><g transform="translate(0.000000,3258.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M16781 24308 c-223 -227 -617 -627 -876 -888 -468 -471 -565 -571 -565 -583 0 -4 1763 -8 3918 -10 4271 -3 3932 1 4252 -56 1460 -264 2644 -1525 2815 -2997 88 -761 -98 -1569 -540 -2339 -52 -91 -95 -174 -95 -184 0 -10 61 -75 138 -147 134 -126 260 -249 791 -769 536 -524 588 -575 598 -575 38 0 380 459 577 773 592 944 900 2205 808 3307 -21 254 -80 641 -122 800 -5 19 -25 98 -45 175 -50 197 -60 232 -85 300 -12 33 -34 96 -50 140 -137 394 -282 695 -525 1095 -332 548 -905 1142 -1461 1517 -441 297 -920 518 -1423 658 -348 97 -536 135 -821 168 -184 21 -198 21 -3535 24 l-3350 3 -404 -412z M19183 22100 c-2762 -3 -4175 -8 -4181 -15 -5 -5 -65 -80 -133 -164 -68 -85 -207 -259 -309 -385 -102 -127 -316 -393 -475 -591 -158 -198 -320 -398 -360 -445 -157 -188 -205 -250 -205 -265 0 -13 204 -15 1978 -15 1567 0 1982 -3 1995 -12 16 -12 17 -224 17 -3202 1 -2112 4 -3195 11 -3207 13 -26 2185 -30 2195 -5 3 8 6 1453 7 3211 2 2828 4 3197 17 3205 9 6 449 10 1141 10 l1127 0 55 73 c86 112 313 402 403 512 44 55 136 172 204 260 69 88 240 304 382 480 350 436 366 456 399 490 27 29 39 65 22 65 -5 1 -33 2 -63 3 -30 1 -1932 0 -4227 -3z M20320 16278 c0 -7 0 -507 -2 -1111 -1 -942 0 -1099 13 -1111 8 -7 77 -37 154 -66 192 -73 214 -81 265 -95 25 -7 110 -34 190 -60 732 -234 1656 -303 2495 -184 416 59 579 97 990 234 351 117 488 176 483 208 -2 11 -115 128 -253 261 -137 132 -472 458 -743 725 -272 267 -504 490 -515 495 -15 5 -74 -2 -177 -22 -479 -94 -859 -89 -1373 19 -458 96 -989 347 -1444 681 -53 39 -83 48 -83 26z M5845 11660 l-80 -5 0 -440 0 -440 895 -2 c819 -3 896 -4 907 -20 10 -12 13 -391 13 -1707 0 -1331 3 -1692 13 -1698 19 -12 1025 -10 1048 2 19 11 19 40 19 1703 0 1304 3 1696 12 1705 9 9 212 12 854 12 717 0 843 2 853 14 15 17 16 855 2 869 -9 9 -4396 16 -4536 7z M11839 11650 c-9 -8 -90 -159 -179 -335 -204 -401 -379 -743 -440 -860 -26 -49 -125 -243 -220 -430 -95 -187 -210 -412 -255 -500 -45 -88 -141 -275 -213 -415 -71 -140 -193 -379 -270 -530 -77 -151 -205 -403 -285 -560 -79 -157 -186 -365 -236 -463 -50 -98 -91 -184 -91 -191 0 -24 37 -26 598 -26 539 0 552 0 572 20 11 11 20 25 20 30 0 20 371 755 387 768 21 15 2403 18 2432 2 10 -5 28 -33 41 -62 12 -29 71 -149 129 -268 59 -118 131 -267 161 -330 29 -63 62 -125 73 -137 l20 -23 571 0 c354 0 577 4 586 10 17 11 -540 1134 -1180 2378 -49 94 -144 279 -211 410 -155 303 -243 470 -288 552 -20 36 -42 76 -49 90 -65 138 -440 861 -453 875 -18 18 -1199 13 -1220 -5z m891 -1566 c389 -780 492 -993 486 -1009 -5 -15 -1492 -24 -1530 -9 -9 3 -16 13 -16 21 0 14 175 368 540 1088 100 198 192 379 203 403 13 27 27 42 37 40 9 -2 120 -213 280 -534z M15568 11657 l-21 -7 5 -2146 c5 -1805 8 -2148 19 -2155 27 -17 1036 -11 1053 6 13 14 15 168 13 1396 -3 1518 -7 1430 56 1358 34 -37 363 -395 667 -723 332 -359 574 -624 794 -871 54 -60 133 -146 176 -190 42 -44 101 -107 131 -141 30 -33 180 -197 334 -364 154 -167 313 -340 354 -384 40 -45 81 -84 90 -88 27 -12 1094 -8 1109 4 18 15 18 4308 0 4309 -153 9 -1042 -2 -1049 -12 -6 -8 -7 -598 -4 -1392 7 -1563 14 -1438 -74 -1340 -25 28 -102 113 -170 190 -69 76 -154 170 -190 208 -36 39 -132 142 -212 230 -81 88 -250 272 -375 409 -126 138 -258 282 -294 321 -119 132 -394 429 -485 525 -50 52 -119 127 -155 165 -35 39 -143 153 -240 255 -97 102 -201 212 -230 245 -29 33 -83 92 -118 130 l-64 70 -550 0 c-302 0 -558 -3 -570 -8z M21065 11660 l-40 -5 -3 -2144 c-1 -1601 1 -2147 9 -2158 16 -19 3967 -19 3993 0 15 11 16 56 14 462 l-3 450 -1457 5 c-1008 3 -1460 8 -1468 16 -7 7 -9 139 -8 415 l3 404 90 7 c50 4 648 7 1330 6 682 -1 1246 1 1253 5 17 11 18 847 0 865 -9 9 -319 12 -1333 12 -1014 0 -1324 3 -1333 12 -21 21 -17 732 4 749 13 11 270 13 1443 14 784 0 1432 4 1439 8 14 10 18 862 3 871 -11 7 -3883 13 -3936 6z M25985 11662 c-246 -1 -393 -6 -399 -12 -15 -15 -19 -4279 -4 -4297 13 -17 2198 -19 2440 -3 695 47 1275 279 1707 686 645 607 812 1561 417 2389 -248 520 -753 920 -1401 1109 -33 10 -73 22 -90 28 -75 23 -275 57 -510 84 -152 18 -963 24 -2160 16z m1895 -896 c803 -18 1355 -526 1354 -1246 -1 -663 -497 -1151 -1254 -1235 -188 -21 -1317 -17 -1330 5 -12 18 -13 2449 -2 2467 12 18 601 23 1232 9z M30910 11660 l-45 -5 -3 -2144 c-1 -1576 1 -2147 9 -2157 16 -19 1018 -21 1037 -2 18 18 17 4293 0 4305 -14 9 -923 11 -998 3z"/></g><g transform="translate(0.000000,3258.000000) scale(0.100000,-0.100000)" class="logo-g"><path d="M22198 17498 c-53 -18 -13 -83 94 -155 20 -13 42 -38 48 -54 7 -16 27 -41 44 -55 33 -28 105 -98 659 -639 192 -187 358 -346 370 -355 12 -8 155 -148 318 -310 467 -465 669 -660 684 -660 7 0 25 -20 39 -44 14 -24 38 -51 53 -61 15 -10 106 -95 201 -189 95 -94 181 -175 190 -179 10 -5 26 -23 36 -40 10 -18 59 -68 108 -112 96 -86 115 -105 247 -237 47 -49 94 -90 103 -93 9 -4 20 -14 23 -24 3 -11 45 -56 93 -102 48 -46 130 -127 182 -179 52 -52 122 -121 155 -152 33 -32 80 -78 104 -103 25 -25 49 -45 54 -45 5 0 29 -16 53 -36 l44 -37 1243 -2 c683 -1 1252 1 1265 6 32 12 27 39 -16 84 -101 106 -632 617 -669 644 -23 17 -49 44 -57 60 -9 16 -30 41 -48 56 -46 37 -377 354 -408 389 -48 56 -116 122 -290 283 -96 90 -184 172 -195 184 -130 138 -437 434 -462 445 -18 8 -40 29 -49 47 -18 34 -413 425 -448 442 -12 6 -26 22 -33 35 -13 28 -412 415 -455 443 -16 10 -28 23 -28 31 0 16 -419 424 -452 440 -13 6 -30 26 -39 43 -9 18 -36 49 -60 69 -24 20 -69 62 -99 94 -40 43 -66 61 -97 69 -54 15 -2465 14 -2505 -1z M34850 11770 c-102 -4 -212 -13 -245 -19 -119 -22 -192 -39 -295 -68 -58 -17 -127 -36 -155 -44 -27 -7 -61 -21 -75 -30 -14 -10 -52 -25 -85 -35 -89 -25 -403 -194 -534 -288 -206 -146 -456 -392 -534 -525 -18 -29 -52 -83 -76 -120 -71 -106 -201 -374 -215 -445 -8 -34 -23 -94 -34 -132 -97 -323 -95 -943 3 -1174 9 -19 24 -64 34 -100 36 -122 107 -291 147 -350 17 -25 42 -65 55 -90 13 -25 41 -70 62 -100 21 -30 52 -75 69 -100 16 -25 50 -60 74 -78 24 -18 44 -39 44 -47 0 -37 420 -393 466 -395 7 0 35 -16 62 -35 248 -170 767 -333 1165 -365 259 -21 678 -6 742 27 17 8 57 17 90 19 59 5 118 16 183 36 36 11 66 56 55 84 -7 20 -76 97 -158 179 -34 33 -74 77 -89 98 -15 21 -38 43 -50 49 -13 5 -31 24 -41 41 -21 35 -264 304 -294 325 -12 9 -77 16 -183 22 -89 5 -192 16 -228 24 -312 70 -359 84 -430 126 -36 22 -76 43 -90 49 -14 5 -50 26 -80 45 -30 20 -60 36 -68 36 -17 0 -229 203 -262 251 -14 21 -48 70 -76 111 -42 61 -144 269 -144 294 0 4 -10 18 -22 31 -38 41 -63 445 -39 635 10 71 58 246 93 338 72 185 298 468 453 565 17 11 46 31 65 46 87 67 350 182 465 203 44 8 112 22 150 30 99 22 293 31 398 17 48 -6 126 -16 175 -21 98 -12 202 -35 247 -55 17 -7 59 -24 95 -36 36 -13 81 -33 100 -45 19 -12 58 -27 85 -34 28 -8 61 -24 75 -39 14 -15 48 -42 75 -60 28 -19 76 -58 107 -88 31 -29 60 -53 65 -53 5 0 23 -19 40 -42 17 -24 65 -88 107 -143 41 -55 87 -129 102 -165 15 -36 37 -83 49 -105 13 -22 26 -60 30 -85 4 -25 15 -75 25 -112 41 -151 51 -430 20 -553 -6 -22 -17 -75 -25 -118 -9 -47 -31 -114 -58 -170 -25 -51 -47 -104 -50 -118 -4 -14 -18 -38 -32 -53 -14 -15 -32 -41 -41 -59 -21 -42 -64 -87 -83 -87 -8 0 -49 35 -90 78 -42 43 -85 85 -96 93 -18 13 -46 47 -138 167 -48 64 -38 63 -590 63 -541 1 -576 -2 -577 -53 0 -10 110 -120 148 -147 18 -12 39 -36 48 -53 8 -16 77 -92 152 -168 75 -77 160 -166 187 -199 28 -34 65 -70 83 -82 18 -12 40 -33 49 -48 9 -14 40 -51 70 -81 29 -30 85 -91 124 -135 39 -44 91 -96 116 -116 24 -19 52 -49 63 -66 10 -17 35 -46 56 -65 20 -18 46 -44 58 -57 11 -13 40 -44 63 -70 22 -25 74 -84 115 -130 137 -158 420 -449 442 -455 35 -9 938 -6 980 3 51 12 63 25 45 49 -66 91 -110 145 -153 188 -105 106 -156 160 -156 167 0 5 -42 56 -94 115 -195 221 -216 247 -216 264 0 9 36 57 79 105 44 48 93 106 110 128 115 152 241 341 241 362 0 7 11 30 24 51 23 37 132 353 160 467 60 241 57 697 -5 950 -5 22 -16 67 -24 100 -18 75 -62 215 -74 229 -4 6 -20 44 -35 83 -15 40 -32 76 -37 79 -6 3 -21 29 -33 57 -23 51 -39 75 -178 269 -120 169 -319 365 -468 463 -25 16 -60 42 -78 57 -18 15 -51 38 -73 50 -22 13 -66 38 -97 55 -87 50 -218 112 -307 145 -151 58 -307 108 -336 108 -15 0 -40 5 -56 11 -30 11 -137 33 -278 55 -112 18 -459 25 -705 14z"/></g></g></g></g></svg><span class="sr-only">TanEdiQ</span></a>
+    <nav class="links" aria-label="Page sections">
+      <a href="../">tanediq.com</a>
+      <a href="#book">Book</a>
+      <a href="#recipes">Recipes</a>
+      <a href="#buy">Buy</a>
+      <a href="#author">Author</a>
+      <a href="#work-with-me">Work with me</a>
+    </nav>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../../gramata/" hreflang="lv" lang="lv" data-lang-switch="lv" title="Latviski">LV</a>
+        <a href="./" hreflang="en" aria-current="page" title="English">EN</a>
+      </div>
+      <a class="btn btn-primary" data-goatcounter-click="en/book/header-contact" href="#work-with-me">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="book" aria-labelledby="hero-title">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="chip">Coming soon</span> Amazon · 2026</span>
+        <h1 id="hero-title">The Practical <span class="ai">AI</span> Solutions Cookbook</h1>
+        <span class="flag" aria-hidden="true"></span>
+        <p class="lede"><strong>From ideas and data to a secure, tested AI solution.</strong> A hands-on guide for business leaders, public sector teams and technology professionals: how to define the problem, prepare the data, choose a model, measure results, comply with the EU AI Act and GDPR, and deploy the system.</p>
+        <div class="cta-row">
+          <!-- AMAZON: when the book is live, make this the primary "Buy on Amazon" link (see #buy) -->
+          <a class="btn btn-primary" data-goatcounter-click="en/book/hero-recipes" href="#recipes">Explore the recipes
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+          <a class="btn btn-ghost" data-goatcounter-click="en/book/hero-buy" href="#buy">Where to buy</a>
+        </div>
+        <div class="meta">
+          <span>Author <b>Edijs Tanons</b></span>
+          <span>ISBN <b>978-9934-38-865-1</b></span>
+          <span>Language <b>English</b></span>
+        </div>
+      </div>
+      <div class="cover-wrap">
+        <img class="cover" src="../../assets/cover-en.jpg" alt="Book cover: The Practical AI Solutions Cookbook. From ideas and data to a secure, tested AI solution. Edijs Tanons." width="620" height="991">
+      </div>
+    </div>
+  </section>
+
+  <div class="principle">
+    <div class="wrap">
+      <span class="mark" aria-hidden="true">“</span>
+      <blockquote>Start with the simplest technology that can reliably solve the specific problem.
+        <cite>THE BOOK'S CORE PRINCIPLE · PREFACE</cite></blockquote>
+    </div>
+  </div>
+
+  <section aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Who it is for</span>
+        <h2 id="who-title">Written for the people who make the decisions, not just programmers</h2>
+        <p>Conversations about AI too often begin with “Which model should we choose?”. The book starts with the business problem, the data and how to measure objectively whether the solution works.</p>
+      </div>
+      <div class="aud">
+        <div><b>Business leaders</b><span>When AI is needed, what it costs and how to assess the return.</span></div>
+        <div><b>Public sector teams</b><span>Safe AI adoption, EU AI Act risk levels and GDPR requirements.</span></div>
+        <div><b>IT directors</b><span>Infrastructure, model choice, cloud or your own GPU environment.</span></div>
+        <div><b>Project and product managers</b><span>From pilot project to production and scaling.</span></div>
+        <div><b>Data specialists</b><span>Data readiness, evaluation, red teaming and monitoring.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="path-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">The universal path to an AI solution</span>
+        <h2 id="path-title">Eight stages almost every AI project goes through</h2>
+        <p>Whether you are building a document assistant, a video analytics system or an AI agent. The book examines each stage separately and teaches a process you can reuse across projects.</p>
+      </div>
+      <ol class="path">
+        <li><b>PROBLEM</b><span>Which specific problem we are solving and how we will measure the result.</span></li>
+        <li><b>DATA</b><span>Whether the data are ready for AI and how to prepare them.</span></li>
+        <li><b>APPROACH</b><span>Prompting, RAG, fine-tuning or a classic ML model.</span></li>
+        <li><b>PROTOTYPE</b><span>The smallest working solution, with real data.</span></li>
+        <li><b>EVALUATION</b><span>Measuring AI quality before deciding to deploy.</span></li>
+        <li><b>SECURITY</b><span>Red teaming, guardrails, the EU AI Act and GDPR.</span></li>
+        <li><b>DEPLOYMENT</b><span>Production architecture and documentation.</span></li>
+        <li><b>MONITORING</b><span>Observability, quality tracking and improvement.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="recipes" aria-labelledby="rec-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Part IV · AI recipes</span>
+        <h2 id="rec-title">Seven recipes with architecture, ingredients and steps</h2>
+        <p>The book is structured as a cookbook. If you already have an idea, you can start straight away with the matching recipe.</p>
+      </div>
+      <div class="recipes">
+        <article class="recipe">
+          <span class="no">RECIPE #01</span>
+          <h3>AI assistant for organisational documents</h3>
+          <p>Answers employees' questions from the organisation's own documents and shows the source (RAG).</p>
+          <div class="chain">DOCUMENTS<i>→</i>CHUNKING<i>→</i>EMBEDDINGS<i>→</i>RETRIEVAL<i>→</i>LLM<i>→</i>ANSWER + SOURCES</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #02</span>
+          <h3>Computer vision</h3>
+          <p>Analysing images and camera feeds: a person in a restricted area, vehicle types, defects, counting objects.</p>
+          <div class="chain">CAMERA<i>→</i>FRAME<i>→</i>MODEL<i>→</i>DETECTION<i>→</i>BUSINESS RULE<i>→</i>ALERT</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #03</span>
+          <h3>AI voice agent</h3>
+          <p>Customer service, bookings, lead qualification and helpdesk by phone, where latency is critical.</p>
+          <div class="chain">CALLER<i>→</i>SPEECH-TO-TEXT<i>→</i>AI AGENT<i>→</i>TOOLS<i>→</i>TEXT-TO-SPEECH</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #04</span>
+          <h3>Document AI</h3>
+          <p>Invoices and other documents turned into structured data and passed to the ERP or another business system.</p>
+          <div class="chain">DOCUMENT<i>→</i>OCR / VISION<i>→</i>CLASSIFICATION<i>→</i>EXTRACTION<i>→</i>VALIDATION<i>→</i>ERP</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #05</span>
+          <h3>Predictive AI</h3>
+          <p>Customer churn, equipment failure, next month's sales, suspicious transactions. Often without an LLM.</p>
+          <div class="chain">HISTORICAL DATA<i>→</i>FEATURES<i>→</i>TRAINING<i>→</i>VALIDATION<i>→</i>PREDICTION</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #06</span>
+          <h3>AI agent (AI employee)</h3>
+          <p>AI that does more than answer: it acts in the CRM, checks contracts and finds incidents, with controlled permissions.</p>
+          <div class="chain">USER<i>→</i>LLM<i>→</i>PLAN<i>→</i>TOOLS<i>→</i>API<i>→</i>RESULT</div>
+        </article>
+        <article class="recipe">
+          <span class="no">RECIPE #07</span>
+          <h3>LLM fine-tuning</h3>
+          <p>When fine-tuning makes sense, when RAG is the better choice and how to adapt a base model.</p>
+          <div class="chain">BASE MODEL<i>→</i>DATASET<i>→</i>FINE-TUNING<i>→</i>EVALUATION</div>
+        </article>
+        <article class="recipe more">
+          <span class="no">APPENDICES A–H</span>
+          <h3>The practical AI toolbox</h3>
+          <p>Data readiness checklist, AI use case canvas, dataset card and model card, risk assessment matrix, production and sandbox readiness checklists, AI glossary.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="contents-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contents</span>
+        <h2 id="contents-title">Ten parts, 25 chapters and seven recipes</h2>
+      </div>
+      <div class="parts">
+        <div class="part"><span class="num">I</span><div><b>Before you start building</b><span>What an AI solution really is, which approach to choose, the anatomy of an AI project.</span></div></div>
+        <div class="part"><span class="num">II</span><div><b>Data: the key ingredient in AI</b><span>Data readiness, data preparation, training, validation and test sets.</span></div></div>
+        <div class="part"><span class="num">III</span><div><b>Models and infrastructure</b><span>Choosing a model, where to run AI, a map of NVIDIA AI technologies.</span></div></div>
+        <div class="part"><span class="num">IV</span><div><b>AI recipes</b><span>RAG, computer vision, voice agent, Document AI, predictive AI, agents, fine-tuning.</span></div></div>
+        <div class="part"><span class="num">V</span><div><b>How to check whether AI really works</b><span>Evaluating AI quality, red teaming and security testing, guardrails.</span></div></div>
+        <div class="part"><span class="num">VI</span><div><b>From AI prototype to production</b><span>Production architecture, observability and monitoring, project documentation.</span></div></div>
+        <div class="part"><span class="num">VII</span><div><b>The AI Act and safe AI</b><span>How to assess the risk of an AI system, GDPR and AI.</span></div></div>
+        <div class="part"><span class="num">VIII</span><div><b>Regulatory sandboxes for AI</b><span>When to enter an AI sandbox, AI solution readiness assessment.</span></div></div>
+        <div class="part"><span class="num">IX</span><div><b>From sandbox to market</b><span>Designing a pilot, from pilot to production, scaling and exporting.</span></div></div>
+        <div class="part"><span class="num">X</span><div><b>Practical tools</b><span>AI project calculator, infrastructure sizing, the AI project team.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="buy" id="buy" aria-labelledby="buy-title">
+    <div class="wrap buy-grid">
+      <div class="sec-head" style="margin:0">
+        <span class="eyebrow">Buy · e-book</span>
+        <h2 id="buy-title">Coming soon on Amazon</h2>
+        <p>The English e-book is being published on Amazon, and the link will appear here as soon as it is live. Readers in Latvia can already buy the Latvian edition, <span lang="lv">“AI risinājumu praktiskā pavārgrāmata”</span>, from the Jānis Roze online bookshop. If you would like copies for a team, a training course or an event, write to the author.</p>
+        <div class="cta-row" style="margin-top:6px">
+          <!-- AMAZON: replace this span with <a class="btn btn-primary" data-goatcounter-click="en/book/buy-amazon" href="AMAZON_URL" target="_blank" rel="noopener">Buy on Amazon</a> -->
+          <span class="btn btn-soon" aria-disabled="true">Amazon link coming soon</span>
+          <a class="btn btn-ghost write" data-goatcounter-click="en/book/team-order" data-subject="Books for a team" href="#work-with-me">Order for your team</a>
+        </div>
+        <div class="edition">
+          <img src="../../assets/cover.jpg" alt="" width="620" height="991" loading="lazy">
+          <p><b>Latvian edition:</b> <span lang="lv">“AI risinājumu praktiskā pavārgrāmata”</span> is available now as an e-book from the Jānis Roze online bookshop.</p>
+          <a data-goatcounter-click="en/book/latvian-edition" href="../../gramata/" hreflang="lv">Latvian page →</a>
+        </div>
+      </div>
+      <div class="buy-card">
+        <span class="chip">Coming soon</span>
+        <span class="store">The Practical AI Solutions Cookbook</span>
+        <dl class="spec">
+          <dt>Author</dt><dd>Edijs Tanons</dd>
+          <dt>Format</dt><dd>e-book (EPUB)</dd>
+          <dt>Store</dt><dd>Amazon (link coming soon)</dd>
+          <dt>Publisher</dt><dd>Edijs Tanons, 2026</dd>
+          <dt>ISBN</dt><dd>978-9934-38-865-1</dd>
+          <dt>UDC</dt><dd>004.8</dd>
+          <dt>Language</dt><dd>English</dd>
+          <dt>Also in</dt><dd><a href="../../gramata/" hreflang="lv">Latvian</a> (Jānis Roze)</dd>
+        </dl>
+        <p class="muted" style="font-size:var(--t-xs)">Regulatory information (EU AI Act, GDPR, the MIC regulatory sandbox) reflects the position as at October 2026. A practical methodology, not legal advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="author" aria-labelledby="author-title">
+    <div class="wrap author-grid">
+      <div class="author-side">
+        <div class="monogram" aria-hidden="true">ET</div>
+        <div class="sec-head" style="margin:0">
+          <span class="eyebrow">About the author</span>
+          <h2 id="author-title">Edijs Tanons</h2>
+          <p>Technology, business and practical AI implementation</p>
+        </div>
+        <ul class="facts">
+          <li><b>20+</b><span>years in the Latvian and international IT sectors</span></li>
+          <li><b>IBM</b><span>led IBM's business in Latvia; senior roles also at LG Electronics</span></li>
+          <li><b>Datakom</b><span>Innovation Director: AI solutions, private AI infrastructure, HPC</span></li>
+          <li><b>IT Cluster</b><span>member of the council of the Latvian IT Cluster</span></li>
+        </ul>
+      </div>
+      <div class="bio">
+        <p>Edijs Tanons is a technology and business development leader whose work has always connected two worlds: technology and business.</p>
+        <p>He has held senior positions at international technology companies such as IBM and LG Electronics, led IBM's business in Latvia, and worked extensively on corporate digital transformation, data analytics, infrastructure and the adoption of new technologies. He was already speaking publicly about business analytics and the use of data during the development of IBM Watson.</p>
+        <p>As Innovation Director at Datakom, he develops new technologies and business areas, from AI solutions for businesses and public sector organisations to private AI infrastructure, high-performance computing and the practical implementation of generative AI.</p>
+        <p>He has studied through programmes at the University of Illinois Urbana-Champaign, the University of Pennsylvania and the University of Virginia, including strategic management, business administration, financial management, design thinking and the practical application of AI.</p>
+        <blockquote class="quote">The future of AI should not belong exclusively to those with the greatest resources. It should also belong to those with the courage to imagine, the curiosity to learn, the ingenuity to create and the determination to make things happen.
+          <cite>FROM “WHY THIS BOOK?”</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="work-with-me" aria-labelledby="wwm-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Work with me</span>
+        <h2 id="wwm-title">Let's meet, train your team or build your AI project together</h2>
+        <p>Write a couple of sentences about your idea or need, and we will agree on a time to meet, in person or online.</p>
+      </div>
+      <div class="offers">
+        <article class="offer">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span>
+          <h3>Meetings</h3>
+          <ul>
+            <li>A conversation about AI opportunities for your organisation</li>
+            <li>A talk or keynote at your event</li>
+            <li>A book presentation for your team</li>
+          </ul>
+          <a class="write" data-goatcounter-click="en/book/request-meeting" data-subject="Meeting" href="#">Request a meeting →</a>
+        </article>
+        <article class="offer">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5"/></svg></span>
+          <h3>Training</h3>
+          <ul>
+            <li>For leaders: how to choose and assess an AI project</li>
+            <li>For teams: data, recipes, evaluation</li>
+            <li>Applying the EU AI Act and GDPR in practice</li>
+          </ul>
+          <a class="write" data-goatcounter-click="en/book/request-training" data-subject="Training" href="#">Request training →</a>
+        </article>
+        <article class="offer">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span>
+          <h3>Help with a project</h3>
+          <ul>
+            <li>Idea and data readiness assessment</li>
+            <li>Choice of approach, model and infrastructure</li>
+            <li>Pilot project and the road to production</li>
+          </ul>
+          <a class="write" data-goatcounter-click="en/book/describe-project" data-subject="Help with an AI project" href="#">Describe your project →</a>
+        </article>
+      </div>
+      <div class="contact">
+        <div class="contact-card">
+          <span class="label">Email</span>
+          <span class="value" id="email">Edijs.Tanons@datakom.lv</span>
+          <div class="row">
+            <button class="btn btn-primary" data-goatcounter-click="en/book/copy-email" id="copy-email" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copy address</button>
+            <a class="btn btn-ghost" data-goatcounter-click="en/book/write-email" id="mail-link" href="mailto:Edijs.Tanons@datakom.lv">Send an email</a>
+            <span class="copied" id="copied" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="label">LinkedIn</span>
+          <span class="value">Edijs Tanons</span>
+          <div class="row">
+            <a class="btn btn-primary" data-goatcounter-click="en/book/linkedin" id="linkedin" href="https://www.linkedin.com/in/tanons" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+              Connect on LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Edijs Tanons · <a href="../">TanEdiQ</a> · Intelligence in action</span>
+    <span>ISBN 978-9934-38-865-1 · <a href="../../gramata/" hreflang="lv" lang="lv" data-lang-switch="lv">Latviski</a></span>
+  </div>
+</footer>
+<script data-goatcounter="https://tanediq.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="../../assets/tanediq.js?v=5"></script>
+</body>
+</html>
