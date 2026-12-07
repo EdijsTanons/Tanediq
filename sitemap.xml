@@ -31,5 +31,15 @@
   <url>
     <loc>https://tanediq.com/gramata/ieskats/</loc>
     <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/ieskats/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/preview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/preview/"/>
+  </url>
+  <url>
+    <loc>https://tanediq.com/en/book/preview/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://tanediq.com/gramata/ieskats/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tanediq.com/en/book/preview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tanediq.com/en/book/preview/"/>
   </url>
 </urlset>
