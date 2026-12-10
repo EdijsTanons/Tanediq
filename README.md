@@ -8,7 +8,7 @@ Edija Tanona vietne [tanediq.com](https://tanediq.com), publicēta ar GitHub Pag
 | `/gramata/` | *AI risinājumu praktiskā pavārgrāmata* (ISBN 978-9934-38-841-5) |
 | `/gramata/ieskats/` | Ieskats grāmatā: 19 lappuses (titullapa, par autoru, priekšvārds, saturs, 1. nodaļas sākums) |
 | `/en/` | Sākumlapa angliski (darbi, par mani, kontakti) |
-| `/en/book/` | *The Practical AI Solutions Cookbook*, angļu izdevums (ISBN 978-9934-38-865-1), drīzumā Amazon |
+| `/en/book/` | *The Practical AI Solutions Cookbook*, angļu izdevums (ISBN 978-9934-38-865-1), Kindle e-grāmata Amazon |
 | `/en/book/preview/` | Look inside: 20 lappuses no angļu grāmatas (titullapa, par autoru, Why this book?, priekšvārds, saturs, 1. nodaļas sākums) |
 | `/assets/` | Kopīgais stils (`tanediq.css`), skripts (`tanediq.js`) un attēli |
 
@@ -22,8 +22,8 @@ Tad pievieno tās adresi `sitemap.xml` un atjauno `lastmod` datumu, lai meklēt�
 - Automātiskas pāradresācijas nav (tā traucētu meklētājiem un cilvēkiem, kas apzināti atver citu valodu). Ja pārlūka valoda neatbilst lapai, augšā parādās josla “This page is also available in English” / “Šī lapa ir pieejama arī latviešu valodā”. Izvēle (pārslēgs vai josla) tiek atcerēta pārlūkā (`localStorage`, atslēga `tq-lang`), sīkdatnes netiek lietotas.
 - Katram pārim ir `hreflang` saites (`lv`, `en`, `x-default` → angļu versija) gan lapās, gan `sitemap.xml`.
 - Grāmatas izdevumi ir sasaistīti: latviešu lapā ir bloks par angļu izdevumu, angļu lapā par latviešu izdevumu. JSON-LD: `workTranslation` / `translationOfWork`.
-- Kad angļu grāmata būs Amazon: `en/book/index.html` un `en/book/preview/index.html` meklēt komentārus `AMAZON` (hero, iegādes bloks, ieskata augša un beigas) un ielikt saiti, pievienot `offers` Book JSON-LD, nomainīt “Coming soon”; latviešu lapās un `/en/` atjaunot tekstu “drīzumā Amazon”.
-- GoatCounter notikumi angļu lapās sākas ar `en/` (piem. `en/book/hero-preview`, `en/book/buy-preview`, `en/book/preview-buy-top`, `en/book/preview-buy`, `en/book/preview-back`, `en/book/preview-read-to-end`), latviešu lapās paliek kā līdz šim (`gramata/...`).
+- Angļu grāmata Amazon (Kindle e-grāmata, ASIN B0HVBXDK3T, publicēta 2026-12-10): galvenā saite https://www.amazon.com/dp/B0HVBXDK3T, Eiropai arī https://www.amazon.nl/dp/B0HVBXDK3T. Saites ir `/en/book/` (hero, iegāde, specifikācija), `/en/book/preview/` (augšā un beigās), `/en/` un latviešu `/` un `/gramata/`. Mainot saiti, meklēt `B0HVBXDK3T` visos failos. Cenu JSON-LD `offers` var pievienot, kad cena zināma.
+- GoatCounter notikumi angļu lapās sākas ar `en/` (piem. `en/book/hero-preview`, `en/book/buy-preview`, `en/book/preview-buy-top`, `en/book/preview-buy`, `en/book/preview-back`, `en/book/preview-read-to-end`; Amazon klikšķi `en/book/hero-amazon`, `en/book/buy-amazon-com`, `en/book/buy-amazon-nl`, `en/book/spec-amazon`, `gramata/iegade-amazon`, `gramata/spec-amazon`), latviešu lapās paliek kā līdz šim (`gramata/...`).
 - Jaunu lapu veido abās valodās un abas pievieno `sitemap.xml` ar `xhtml:link` alternatīvām.
 
 ## Meklētāji
